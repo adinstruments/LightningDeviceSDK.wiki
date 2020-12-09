@@ -1,1 +1,1 @@
-![device connection log](images/integrationImage.png)
+![device connection]('https://github.com/adinstruments/LightningDeviceSDK/blob/master/images/integrationImage.PNG')
