@@ -1,0 +1,1 @@
+![SDK Inforgraphic](LightningDeviceSDK/SDK infographics v2.01.pdf)
