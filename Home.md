@@ -4,7 +4,9 @@
 
 You will also find 'readme' and setup information at the top level of this repository:
 
-![README](https://github.com/adinstruments/LightningDeviceSDK/blob/master/README.md)
+- ![Readme](https://github.com/adinstruments/LightningDeviceSDK/blob/master/README.md)
+- ![Overview](https://github.com/adinstruments/LightningDeviceSDK/blob/master/OVERVIEW.md)
+
 
 
 
