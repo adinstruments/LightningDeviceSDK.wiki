@@ -1,6 +1,8 @@
-# Welcome to the Lightning Device SDK wiki.
+![3rd party device integration](https://github.com/adinstruments/LightningDeviceSDK/blob/master/images/integrationImage.PNG)
 
-[[/images/integrationImage.PNG|3rd party device integration image]]
+
+
+
 
 
 
